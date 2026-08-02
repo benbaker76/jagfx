@@ -1,0 +1,13 @@
+# Cartridge images are copyrighted - keep them out of the repo
+roms/
+*.jag
+*.j64
+*.rom
+
+# Extraction output
+output/
+
+# Python
+.venv/
+__pycache__/
+*.pyc

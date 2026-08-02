@@ -1,0 +1,151 @@
+Tempest 2k - logo
+579648
+320
+1
+1
+Tempest 2k - ?
+811968
+320
+1
+2
+Tempest 2k - fonts
+1123968
+320
+1
+1
+Tempest 2k - various gfx
+302208
+320
+1
+1
+Jaguar ROM
+41556
+64
+1
+4
+Flip Out - Another ...
+13512
+128
+4
+4
+Fight For Your Life - ?
+368685
+96
+1
+1
+Fight For Your Life - logo
+535203
+192
+1
+2
+Fight For Your Life - 'army'
+3135339
+56
+1
+4
+Defender 2k - R.I.P.
+933648
+64
+1
+2
+Defender 2k - bonus
+1081251
+32
+1
+1
+Theme Park - jag
+2678844
+192
+1
+2
+Raiden - flame
+3100608
+64
+1
+2
+Flashback - rewind
+3094824
+64
+1
+2
+Fever Pitch Soccer - license
+15813
+128
+4
+4
+Kasumi Ninja - symbol
+2155818
+64
+1
+4
+Kasumi Ninja - pause
+748920
+160
+1
+2
+Brutal Sports Football - sprites
+3164913
+32
+512
+4
+Brutal Sports Football - sprites 2
+3625692
+32
+512
+4
+Brutal Sports Football - options
+3810501
+48
+512
+4
+Pitfall - pause
+406935
+120
+4
+4
+Pitfall - sprite
+1728306
+72
+512
+4
+Pitfall - sprite 2
+1871400
+72
+512
+4
+Defender 2k - sprites
+950016
+28
+1
+4
+Colors - colors
+3477
+16
+1
+16
+Sensible Soccer - cry block
+828540
+320
+1
+1
+Sensible Soccer - grass.256 pitch
+2240280
+320
+512
+1
+Sensible Soccer - back.cry
+1243020
+320
+1
+1
+Sensible Soccer - team photo .cry
+1488780
+320
+1
+1
+Sensible Soccer - renlogo.rgb
+1734540
+320
+4
+1
+#END
